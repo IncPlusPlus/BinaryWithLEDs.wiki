@@ -1,2 +1,5 @@
 * [Home](https://github.com/IncPlusPlus/BinaryWithLEDs/wiki)
 * [Build the project yourself](https://github.com/IncPlusPlus/BinaryWithLEDs/wiki/Build-the-project-yourself)
+  * [The physical stuff](https://github.com/IncPlusPlus/BinaryWithLEDs/wiki/The-physical-stuff)
+  * [The code](https://github.com/IncPlusPlus/BinaryWithLEDs/wiki/The-code)
+  * [Troubleshooting](https://github.com/IncPlusPlus/BinaryWithLEDs/wiki/Troubleshooting)
